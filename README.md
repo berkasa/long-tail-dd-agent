@@ -137,7 +137,9 @@ test/           Grounding + risk-logic unit tests (node:test)
 
 ## Demo
 
-- Live demo: _link added at submission_
+- Live demo: https://long-tail-dd-agent-production.up.railway.app
+  (hosted on Railway's free trial; first load after idle may take a few
+  seconds while the service wakes)
 - Demo video (≤ 3 min): _link added at submission_
 
 ## Team
