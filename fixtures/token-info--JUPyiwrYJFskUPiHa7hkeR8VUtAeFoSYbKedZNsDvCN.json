@@ -1,0 +1,62 @@
+{
+  "recordedAt": "2026-12-11T15:51:14.367Z",
+  "note": "schema sample transcribed from official CoinGecko docs example; replaced by live data when an API key is set (source: docs.coingecko.com token-info / token-data / pool-ohlcv / top-holders / wallet-balances / wallet-pnl / search-pools examples; token identity fields adjusted to the demo token)",
+  "response": {
+    "data": {
+      "id": "solana_JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "type": "token",
+      "attributes": {
+        "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+        "name": "Jupiter",
+        "symbol": "JUP",
+        "decimals": 6,
+        "image_url": "https://coin-images.coingecko.com/coins/images/34188/large/jup.png?1704266489",
+        "image": {
+          "thumb": "https://coin-images.coingecko.com/coins/images/34188/thumb/jup.png?1704266489",
+          "small": "https://coin-images.coingecko.com/coins/images/34188/small/jup.png?1704266489",
+          "large": "https://coin-images.coingecko.com/coins/images/34188/large/jup.png?1704266489"
+        },
+        "banner_image_url": null,
+        "coingecko_coin_id": "jupiter-exchange-solana",
+        "websites": [],
+        "discord_url": null,
+        "farcaster_url": null,
+        "zora_url": null,
+        "telegram_handle": null,
+        "twitter_handle": "JupiterExchange",
+        "description": "Jupiter is a cryptocurrency exchange platform on the Solana blockchain, offering features such as token swapping, limit orders, dollar-cost averaging, and a bridge for asset transfers to Solana. It provides users with tools to find the best trading prices and includes a beta version for perpetual futures trading. Jupiter finds the best price route for your swap by aggregating all the major liquidi",
+        "gt_score": 72.74778837438193,
+        "gt_score_details": {
+          "pool": 77.143,
+          "transaction": 64,
+          "creation": 100,
+          "info": 100,
+          "holders": 81.25
+        },
+        "gt_verified": true,
+        "categories": [
+          "Decentralized Exchange (DEX)"
+        ],
+        "gt_category_ids": [
+          "decentralized-exchange"
+        ],
+        "holders": {
+          "count": 19901,
+          "distribution_percentage": {
+            "top_10": "32.9547",
+            "11_20": "7.1417",
+            "21_40": "9.5026",
+            "rest": "50.401"
+          },
+          "last_updated": "2026-09-29T03:08:40Z"
+        },
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "is_honeypot": "unknown",
+        "is_nsfw": false,
+        "developer_address": "J3k4T9XHhhAGrZ64ukcya19FApC8jf8xaTWwYJfjTR4p",
+        "developer_holding_percentage": "10.72"
+      }
+    }
+  }
+}

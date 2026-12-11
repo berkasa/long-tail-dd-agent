@@ -1,0 +1,27 @@
+{
+  "recordedAt": "2026-12-11T15:51:14.367Z",
+  "note": "schema sample transcribed from official CoinGecko docs example; replaced by live data when an API key is set (source: docs.coingecko.com token-info / token-data / pool-ohlcv / top-holders / wallet-balances / wallet-pnl / search-pools examples; token identity fields adjusted to the demo token)",
+  "response": {
+    "data": {
+      "id": "f9514906-8429-4012-b801-ac4a0a757644",
+      "type": "simple_token_price",
+      "attributes": {
+        "token_prices": {
+          "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN": "0.002108045566"
+        },
+        "h24_price_change_percentage": {
+          "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN": "-18.37"
+        },
+        "h24_volume_usd": {
+          "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN": "235212.154504941"
+        },
+        "market_cap_usd": {
+          "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN": "2107721.3542324"
+        },
+        "total_reserve_in_usd": {
+          "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN": "324836.697324327524302253045722035111416063520235345591137965837590196823952"
+        }
+      }
+    }
+  }
+}
